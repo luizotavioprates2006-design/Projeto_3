@@ -18,10 +18,8 @@ class Jogo:
     def exibir(self):
         print(f'{self.id}, {self.titulo}, {self.console}, {self.genero}, {self.publisher}, {self.developer}, {self.critic_score}, {self.total_sales}, {self.na_sales}, {self.jp_sales}, {self.pal_sales}, {self.other_sales}, {self.release_date}')
 
-
-        def linha_backlog(self):
-            return f'{self.id};{self.titulo};{self.console}'
-        
-        def linha_recentes(self):
-            return f'{self.id};{self.titulo};{self.console}'
-        
+    def linha_backlog(self):
+        return f'{self.id};{self.titulo};{self.console}'
+    
+    def linha_recentes(self):
+        return f'{self.id};{self.titulo};{self.console}'
